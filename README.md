@@ -38,6 +38,27 @@ xfce4-panel -r
 Then right-click the panel → **Panel** → **Add New Items…** and add
 **Spacer**. Right-click it → **Properties** to set its style and length.
 
+## Screenshots
+
+The spacer sits between the status icons and the clock, with the
+transparent style.
+
+- Fixed length of 30 px
+
+![Fixed length of 30 px](docs/images/xfce4-spacer-fixed-30px.png)
+
+- Fixed length of 240 px
+
+![Fixed length of 240 px](docs/images/xfce4-spacer-fixed-240px.png)
+
+- Filling the free space, with no maximum
+
+![Filling the free space](docs/images/xfce4-spacer-fill.png)
+
+- Filling the free space, up to a maximum of 300 px
+
+![Filling the free space up to 300 px](docs/images/xfce4-spacer-fill-max-300px.png)
+
 ## How the limits behave
 
 - **Fill free space** with no maximum works like the stock separator's
