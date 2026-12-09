@@ -1,0 +1,9 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Icon=org.xfce.panel.separator
+Name=Spacer
+Comment=Separator with a fixed length, or one that fills free space within a minimum and maximum
+X-XFCE-Module=spacer
+X-XFCE-Internal=TRUE
+X-XFCE-Unique=false
+X-XFCE-API=2.0

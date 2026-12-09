@@ -1,0 +1,21 @@
+Source: xfce4-spacer-plugin
+Section: xfce
+Priority: optional
+Maintainer: Rodrigo <rodrigo@ffr.cl>
+Build-Depends: debhelper-compat (= 13),
+               pkgconf,
+               libglib2.0-dev,
+               libgtk-3-dev,
+               libxfce4panel-2.0-dev,
+               libxfce4ui-2-dev,
+               xfce4-dev-tools
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: xfce4-spacer-plugin
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, xfce4-panel (>= 4.16.0)
+Description: Configurable-length separator plugin for the Xfce panel
+ A separator for xfce4-panel whose length can be fixed (e.g. 30 px) or
+ fill the panel's free space within an optional minimum and maximum.
+ Draws as transparent space, a line, a handle or dots.
